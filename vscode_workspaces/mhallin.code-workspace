@@ -10,6 +10,9 @@
 		},
 		{
 			"path": ".."
+		},
+		{
+			"path": "../../../home/runner/github/mhallin2/Hosting-Ansible-EE"
 		}
 	],
 	"settings": {
@@ -37,6 +40,7 @@
 			"fuser",
 			"getenforce",
 			"gitblame",
+			"gotvc",
 			"Hallengrens",
 			"horizontalscanning",
 			"Isort",
@@ -51,6 +55,7 @@
 			"openscap",
 			"osgpo",
 			"PKGM",
+			"pnputil",
 			"pydoclint",
 			"PZSDC",
 			"PZUS",
@@ -59,12 +64,16 @@
 			"Rickard",
 			"SERVERSTANDARD",
 			"setenforce",
+			"setuptools",
 			"SQLSERVERAGENT",
+			"tzdata",
 			"UEFI",
 			"unattend",
+			"urllib",
 			"vcpus",
 			"Virtio",
 			"volvor7",
+			"Winlogon",
 			"xorriso"
 		],
 		"cSpell.customDictionaries": {
